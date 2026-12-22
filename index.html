@@ -12,11 +12,14 @@
 
     <h1> SEE MAGIC HAPPEN! </h1>
 
-    <p> The default song is the one made by me (I accidentally created a boss fight song) </h2>
+    <h2> The default song is the one made by me (I accidentally created a boss fight song) </h2>
 
     <input type="file" id="file" accept="audio/*, .mp3, .wav">
     <audio id="audio" src="Boss_Fight_Song_by_Me.wav" controls> </audio>
+    <div id="caja">
+    <img id="grito" src="Nogrito.png">
     <canvas id="canvas" width="800" height="300"></canvas>
+    </div>
     <link rel="stylesheet" href="index.css">
 
     
@@ -90,7 +93,16 @@
                 requestAnimationFrame(draw);
             }
 
-    </script>
+            const grito = document.getElementById("grito");
 
-</body>
+                audio.addEventListener("play", () => {
+                    grito.src = "Grito.png";
+                });
+
+                audio.addEventListener("pause", () => {
+                    grito.src = "Nogrito.png";
+                });
+                
+        </script>
+    </body>
 </html>

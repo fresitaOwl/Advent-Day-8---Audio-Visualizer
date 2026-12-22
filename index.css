@@ -25,3 +25,17 @@ input[type="file"]::file-selector-button {
 audio::-webkit-media-controls-panel {
     background-color: #53009c;
 }
+
+#caja {
+    display: flex;
+    align-items: flex-end;
+}
+
+#canvas {
+    margin-bottom: 250px;
+}
+
+#grito {
+    position: relative;
+    top: 120px;
+}
